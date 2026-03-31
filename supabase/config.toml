@@ -1,0 +1,4 @@
+project_id = "hjkviewtuzvknwbhvzve"
+
+[functions.startup-news]
+verify_jwt = false
